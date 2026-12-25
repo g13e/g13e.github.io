@@ -23,4 +23,4 @@ hide_credits: true
 exclude: [Gemfile, Gemfile.lock, README.md, LICENSE.txt, vendor, .bundle]
 
 # Google Analytics 4: only loads after a visitor accepts (see assets/js/consent.js)
-google_analytics: G-XF9VZVMPWT
+google_analytics: G-VGVFKYD517

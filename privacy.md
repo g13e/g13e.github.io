@@ -21,7 +21,7 @@ If you accept, this site uses Google Analytics to show me how many people visit,
 
 - **What is collected:** the pages you visit, how you use them, the site you came from, your approximate location, and your browser and device type.
 - **Your IP address:** Google says it uses IP addresses from the EU only to work out an approximate location, and doesn't log or store them.
-- **Cookies:** `_ga` and `_ga_XF9VZVMPWT`, which tell visits apart. They last up to six months.
+- **Cookies:** `_ga` and `_ga_VGVFKYD517`, which tell visits apart. They last up to six months.
 - **How long it is kept:** data linked to your visits is deleted from Google Analytics after two months. Overall totals, such as page views, may be kept for longer.
 - **Who receives it:** Google, which may also process the data in the United States. See [Google's privacy policy](https://policies.google.com/privacy).
 - **Advertising:** I have turned off Google's advertising features on this site.
