@@ -11,13 +11,6 @@ url: "https://g13e.net" # the base hostname & protocol for your site, e.g. http:
 # Build settings
 markdown: kramdown
 
-#necessary plugins
-plugins:
-  - jekyll-paginate
-
-# pagination settings
-paginate: 3
-paginate_path: "/page/:num/"
 show_excerpts: true
 excerpt_length: 20
 

@@ -83,3 +83,23 @@
     }
   }
 }
+
+// Articles page: every article by year, date then title
+.post .archive {
+  list-style: none;
+  margin: 0;
+  li {
+    align-items: baseline;
+    display: flex;
+    margin: 0 0 .75em;
+  }
+  time {
+    color: $muted-text-color;
+    flex: 0 0 4.5em;
+  }
+}
+
+.all-articles {
+  margin-top: 2em;
+  text-align: center;
+}

@@ -2,79 +2,31 @@
 layout: default
 ---
 
-{% if site.data.menu and site.paginate and site.paginate_path and paginator.page > 1 %}
-  <header class="site-band">
-    {% include menu.html %}
-  </header>
-{% elsif site.paginate and site.paginate_path and paginator.page > 1 %}
-  {% include back-link.html %}
-{% else %}
-  <header class="site-band site-masthead">
-    {% include menu.html %}
-    {% if site.title %}
-      <div class="site-masthead__title">
-        {% include symbol-tangle.html %}
-        <h1>{{ site.title }}</h1>
-        {% include symbol-bulb.html %}
-      </div>
-    {% endif %}
-    {% if site.title %}
-      <h2>
-        {{ site.description | replace: '. ', '.<br><span>' }}</span>
-      </h2>
-    {% endif %}
-  </header>
-{% endif %}
+<header class="site-band site-masthead">
+  {% include menu.html %}
+  <div class="site-masthead__title">
+    {% include symbol-tangle.html %}
+    <h1>{{ site.title }}</h1>
+    {% include symbol-bulb.html %}
+  </div>
+  <h2>
+    {{ site.description | replace: '. ', '.<br><span>' }}</span>
+  </h2>
+</header>
 
 <main class="home" id="main" role="main" aria-label="Content">
 
-  <h1 class="content-title divided">
-    {% if site.paginate and site.paginate_path and paginator.page > 1 %}
-      Page {{ paginator.page }}
-    {% else %}
-      Articles
-    {% endif %}
-  </h1>
+  <h1 class="content-title divided">Articles</h1>
 
   {% if site.posts.size == 0 %}
-
     <p class="no-posts">Coming soon.</p>
-
-  {% elsif site.paginate and site.paginate_path %}
-    
-    <ul class="post-list">
-      {% for post in paginator.posts %}
-        {% include post-list-item.html %}
-      {% endfor %}
-    </ul>
-
-    {% if paginator.total_pages > 1 %}
-
-      <div class="post-pagination">
-        {% if paginator.next_page %}
-          <a href="{{ paginator.next_page_path | prepend: site.baseurl  }}" class="pagination-next btn">&lang;&nbsp;Older</a>
-        {% else %}
-          <span>&nbsp;</span>
-        {% endif %}
-        <span class="pagination-number">{{ paginator.page }} of {{ paginator.total_pages }}</span>
-        {% if paginator.previous_page %}
-          <a href="{{ paginator.previous_page_path | prepend: site.baseurl }}" class="pagination-previous btn">Newer&nbsp;&rang;</a>
-        {% else %}
-          <span>&nbsp;</span>
-        {% endif %}
-      </div>
-
-    {% endif %}
-
   {% else %}
-
     <ul class="post-list">
-      {% for post in site.posts %}
+      {% for post in site.posts limit: 3 %}
         {% include post-list-item.html %}
       {% endfor %}
     </ul>
-  
+    <p class="all-articles"><a href="{{ '/articles.html' | relative_url }}">All articles</a></p>
   {% endif %}
-    
 
 </main>

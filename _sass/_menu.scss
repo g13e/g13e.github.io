@@ -1,6 +1,6 @@
 .site-navigation {
   margin-top: 2rem;
-  padding: 0 1rem;
+  padding: 0 .5rem;
   &:hover,
   &:focus-within {
     a {
@@ -28,7 +28,10 @@
 
 .site-navigation a {
   display: block;
-  padding: .25em .5em;
+  padding: .25em .3em;
+  @media (min-width: $on-tablet) {
+    padding: .25em .5em;
+  }
   text-decoration: none;
   transition: opacity .125s ease-in-out;
   &:hover,
