@@ -142,12 +142,13 @@ figcaption {
 }
 
 .skip-navigation {
-  background: $brand-color;
+  background: $navy;
+  color: $cream;
   border: 1px dashed transparent;
   display: block;
   font-size: .875em;
   font-weight: 700;
-  margin-top: -2.625rem;
+  margin-top: -3rem;
   padding: .5rem;
   text-align: center;
   text-decoration: none;
@@ -155,6 +156,7 @@ figcaption {
   &:hover,
   &:focus {
     background: lighten($brand-color, 2.5%);
+    color: $text-color;
     border-color: $text-color;
     margin-top: 0;
   }

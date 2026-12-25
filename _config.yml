@@ -3,9 +3,9 @@
 # Use the Hitchens theme remotely
 # remote_theme: patdryburgh/hitchens-theme
 
-title: g13e hacks
-description: experiments, ideas and more...
-icon: /assets/images/icon-512.png
+title: g13e
+description: Complex things, simply told. And the stories behind them.
+icon: /assets/images/icon-180.png
 url: "https://g13e.net" # the base hostname & protocol for your site, e.g. http://example.com
 
 # Build settings
@@ -13,7 +13,6 @@ markdown: kramdown
 
 #necessary plugins
 plugins:
-  - jekyll-remote-theme # add this line to the plugins list if you already have one
   - jekyll-paginate
 
 # pagination settings
@@ -27,4 +26,5 @@ excerpt_length: 20
 show_downloads: false
 hide_search: true
 hide_credits: true
-google_analytics: UA-69796574-2
+
+exclude: [Gemfile, Gemfile.lock, README.md, LICENSE.txt, vendor, .bundle]

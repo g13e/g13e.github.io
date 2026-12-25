@@ -3,20 +3,24 @@ layout: default
 ---
 
 {% if site.data.menu and site.paginate and site.paginate_path and paginator.page > 1 %}
-  {% include menu.html %}
+  <header class="site-band">
+    {% include menu.html %}
+  </header>
 {% elsif site.paginate and site.paginate_path and paginator.page > 1 %}
   {% include back-link.html %}
 {% else %}
-  <header class="site-masthead">
+  <header class="site-band site-masthead">
     {% include menu.html %}
     {% if site.title %}
-      <h1>
-        {{ site.title }}
-      </h1>
+      <div class="site-masthead__title">
+        {% include symbol-tangle.html %}
+        <h1>{{ site.title }}</h1>
+        {% include symbol-bulb.html %}
+      </div>
     {% endif %}
     {% if site.title %}
       <h2>
-        {{ site.description }}
+        {{ site.description | replace: '. ', '.<br><span>' }}</span>
       </h2>
     {% endif %}
   </header>
@@ -28,11 +32,15 @@ layout: default
     {% if site.paginate and site.paginate_path and paginator.page > 1 %}
       Page {{ paginator.page }}
     {% else %}
-      Contents
+      Articles
     {% endif %}
   </h1>
 
-  {% if site.paginate and site.paginate_path %}
+  {% if site.posts.size == 0 %}
+
+    <p class="no-posts">Coming soon.</p>
+
+  {% elsif site.paginate and site.paginate_path %}
     
     <ul class="post-list">
       {% for post in paginator.posts %}

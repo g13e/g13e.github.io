@@ -1,7 +1,9 @@
 $brand-color:         #fede00;
 $highlight:           lighten($brand-color, 35%);
-$text-color:          #0b0404;
-$muted-text-color:    #64644B;
+$navy:                #0f1c2e;
+$cream:               #f6efe0;
+$text-color:          $navy;
+$muted-text-color:    #47505a;
 $font-family:         "EB Garamond", Garamond, "Times New Roman", serif;
 
 $on-bigphone:         375px;
