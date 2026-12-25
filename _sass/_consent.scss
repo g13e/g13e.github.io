@@ -1,0 +1,74 @@
+.site-legal {
+  display: flex;
+  flex-wrap: wrap;
+  font-size: .75em;
+  gap: 0 1.25em;
+  justify-content: center;
+  padding: 1rem 1rem 2rem;
+  a,
+  button {
+    background: none;
+    border: 0;
+    color: $text-color;
+    cursor: pointer;
+    font: inherit;
+    padding: .25em 0;
+    text-decoration: underline;
+  }
+}
+
+.consent {
+  align-items: center;
+  background: $navy;
+  bottom: 0;
+  box-shadow: 0 -.25rem 1.5rem rgba($navy, .25);
+  box-sizing: border-box;
+  color: $cream;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: .875em;
+  gap: 1rem 2rem;
+  justify-content: center;
+  left: 0;
+  line-height: 1.4;
+  padding: 1.25rem;
+  position: fixed;
+  right: 0;
+  z-index: 10;
+  p {
+    flex: 1 1 18rem;
+    margin: 0;
+    max-width: 36rem;
+  }
+  a {
+    color: $cream;
+  }
+}
+
+.consent__buttons {
+  display: flex;
+  gap: .75rem;
+  // both choices look the same on purpose
+  button {
+    background: $cream;
+    border: 0;
+    border-radius: .25rem;
+    color: $navy;
+    cursor: pointer;
+    font: inherit;
+    min-width: 7rem;
+    padding: .5rem 1rem;
+  }
+  button:hover {
+    background: $brand-color;
+  }
+  button:focus-visible {
+    outline: 2px solid $brand-color;
+    outline-offset: 3px;
+  }
+}
+
+.consent[hidden],
+.site-legal [hidden] {
+  display: none;
+}

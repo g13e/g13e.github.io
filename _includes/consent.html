@@ -1,0 +1,17 @@
+<footer class="site-legal">
+  <a href="{{ '/privacy.html' | relative_url }}">Privacy</a>
+  <button type="button" id="consent-settings" hidden>Cookie settings</button>
+</footer>
+
+<section class="consent" id="consent" aria-label="Cookie choice" tabindex="-1" hidden>
+  <p>
+    Can I use Google Analytics cookies to see which pages people read? Nothing is sent to Google unless you accept.
+    <a href="{{ '/privacy.html' | relative_url }}">Privacy</a>
+  </p>
+  <div class="consent__buttons">
+    <button type="button" data-consent="denied">Decline</button>
+    <button type="button" data-consent="granted">Accept</button>
+  </div>
+</section>
+
+<script src="{{ '/assets/js/consent.js' | relative_url }}?{{ site.time | date: '%s' }}" data-id="{{ site.google_analytics }}" data-live="{% if jekyll.environment == 'production' %}yes{% else %}no{% endif %}" defer></script>

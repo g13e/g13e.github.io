@@ -44,5 +44,9 @@
       </aside>
     {% endunless %}
 
+    {% if site.google_analytics %}
+      {% include consent.html %}
+    {% endif %}
+
   </body>
 </html>
