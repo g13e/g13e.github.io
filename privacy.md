@@ -7,9 +7,7 @@ This page explains what happens to your data when you visit g13e.net. I try to c
 
 ## Who is responsible
 
-**[TO FILL IN BEFORE PUBLISHING: name and contact address]**
-
-Email: [g13e.net@gmail.com](mailto:g13e.net@gmail.com)
+This site is run by g13e. For any question about privacy or your data, write to [g13e.net@gmail.com](mailto:g13e.net@gmail.com).
 
 ## Hosting
 
@@ -39,6 +37,6 @@ This site links to my YouTube channel. Nothing is sent to YouTube unless you fol
 
 ## Your rights
 
-You can ask to see, correct or delete your data, to limit or object to its use, or to receive a copy of it. Write to the address above. You can also complain to your local data protection authority.
+You can ask to see, correct or delete your data, to limit or object to its use, or to receive a copy of it. Write to the email address above. You can also complain to your local data protection authority.
 
 *Last updated: 25 December 2026*
