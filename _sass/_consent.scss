@@ -38,10 +38,11 @@
   p {
     flex: 1 1 18rem;
     margin: 0;
-    max-width: 36rem;
+    max-width: 42rem;
   }
   a {
     color: $cream;
+    white-space: nowrap;
   }
 }
 

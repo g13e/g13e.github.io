@@ -7,7 +7,7 @@ This page explains what happens to your data when you visit g13e.net. I try to c
 
 ## Who is responsible
 
-This site is run by g13e. For any question about privacy or your data, write to [g13e.net@gmail.com](mailto:g13e.net@gmail.com).
+This site is run by g13e.
 
 ## Hosting
 
@@ -37,6 +37,8 @@ This site links to my YouTube channel. Nothing is sent to YouTube unless you fol
 
 ## Your rights
 
-You can ask to see, correct or delete your data, to limit or object to its use, or to receive a copy of it. Write to the email address above. You can also complain to your local data protection authority.
+Google Analytics gives your browser a random ID, not a name, so I can't normally tell which data is yours. The simplest way to stop being counted is to choose **Decline** in **Cookie settings**, which also deletes the analytics cookies. Data already linked to your visits expires by itself, as described above.
 
-*Last updated: 25 December 2026*
+Data protection law also gives you rights over your personal data, including the right to complain to your local data protection authority.
+
+*Last updated: 26 December 2026*
