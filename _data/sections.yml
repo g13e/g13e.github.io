@@ -1,0 +1,14 @@
+# To list an article in a section, add its key to the article's front matter,
+# for example: sections: [how-things-work]
+# An article can be in more than one section.
+- key: how-things-work
+  title: How things work
+  url: /how-things-work.html
+
+- key: stories
+  title: Stories
+  url: /stories.html
+
+- key: data
+  title: Data
+  url: /data.html

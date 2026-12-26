@@ -1,0 +1,16 @@
+---
+layout: page
+---
+
+<div class="section-intro">{{ content }}</div>
+
+{% assign section_posts = site.posts | where_exp: "post", "post.sections contains page.section" %}
+{% if section_posts.size == 0 %}
+  <p class="no-posts">Coming soon.</p>
+{% else %}
+  <ul class="post-list">
+    {% for post in section_posts %}
+      {% include post-list-item.html %}
+    {% endfor %}
+  </ul>
+{% endif %}

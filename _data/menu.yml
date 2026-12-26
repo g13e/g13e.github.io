@@ -1,11 +1,11 @@
-- title: Articles
-  url: /articles.html
+- title: How things work
+  url: /how-things-work.html
+
+- title: Stories
+  url: /stories.html
 
 - title: Data
   url: /data.html
-
-- title: YouTube
-  url: https://www.youtube.com/@g13e_net
 
 - title: About
   url: /about.html

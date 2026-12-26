@@ -12,18 +12,19 @@ layout: default
   <h2>
     {{ site.description | replace: '. ', '.<br><span>' }}</span>
   </h2>
+  {% include youtube-link.html %}
 </header>
 
 <main class="home" id="main" role="main" aria-label="Content">
 
-  <h1 class="content-title divided">Articles</h1>
+  <h1 class="content-title divided">Latest</h1>
 
   {% if site.posts.size == 0 %}
     <p class="no-posts">Coming soon.</p>
   {% else %}
     <ul class="post-list">
-      {% for post in site.posts limit: 3 %}
-        {% include post-list-item.html %}
+      {% for post in site.posts limit: 5 %}
+        {% include post-list-item.html show_section=true %}
       {% endfor %}
     </ul>
     <p class="all-articles"><a href="{{ '/articles.html' | relative_url }}">All articles</a></p>

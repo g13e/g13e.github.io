@@ -1,6 +1,11 @@
 <li>
   <a href="{{ post.url | absolute_url }}" class="post-link">
     <div class="post-link__heading">
+      {% if include.show_section and post.sections %}
+        <span class="post-link__section">
+          {% for section in site.data.sections %}{% if post.sections contains section.key %}<span>{{ section.title }}</span>{% endif %}{% endfor %}
+        </span>
+      {% endif %}
       {% unless post.title == "" %}
           <h1 class="post-link__title">      
             {{ post.title }}

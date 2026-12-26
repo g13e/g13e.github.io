@@ -103,3 +103,36 @@
   margin-top: 2em;
   text-align: center;
 }
+
+// Homepage: which section each article belongs to
+.post-link__section {
+  display: block;
+  font-size: .75em;
+  font-variant: small-caps;
+  color: $muted-text-color;
+  span + span::before {
+    content: " \00b7  ";
+  }
+}
+
+// Section pages: line the list up with the text above it
+.section-intro {
+  margin-bottom: 2em;
+}
+
+.post .post-list {
+  margin: 0;
+  padding: 0;
+  li {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .post-link {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+.post .no-posts {
+  text-align: left;
+}

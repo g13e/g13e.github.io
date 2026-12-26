@@ -1,0 +1,26 @@
+// Separate from the menu, because it leads away from the site
+.youtube-link {
+  font-size: .875em;
+  margin: 1.25rem 0 0;
+  text-align: center;
+  a {
+    align-items: center;
+    display: inline-flex;
+    padding: .25em .5em;
+    text-decoration: none;
+  }
+  a:hover span,
+  a:focus span {
+    text-decoration: underline;
+  }
+  svg {
+    flex: none;
+    height: 1.25em;
+    margin-right: .5em;
+    width: 1.75em;
+  }
+}
+
+body > .youtube-link {
+  margin: .5rem 0 2rem;
+}
