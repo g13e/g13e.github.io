@@ -10,41 +10,42 @@
 }
 
 .post-list li {
-  margin-bottom: 1em;
+  margin-bottom: 2em;
 }
 
 .post-link {
+  align-items: flex-start;
   color: $text-color;
   display: flex;
-  flex-direction: column-reverse;
   text-decoration: none;
-  padding: .25em;
   transition: opacity .125s ease-in-out;
   &:hover,
   &:focus {
     opacity: 1 !important;
   }
+}
+
+.post-link__image {
+  border-radius: .5em;
+  flex: none;
+  height: auto;
+  margin: .25em .75em 0 0;
+  width: 4.5em;
   @media (min-width: $on-tablet) {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    .post-date {
-      margin-left: auto;
-    }
+    margin-right: 1.5em;
+    width: 8.5em;
   }
 }
 
-.post-link__heading {
-  display: block;
-  margin-right: 4em;
-  @media (min-width: $on-tablet) {
-    padding: .25em 0;
-  }
-  h1 {
-    font-size: 1em;
-    margin-bottom: 0;
-    margin-top: 0;
-  }
+.post-link__text {
+  flex: 1;
+  min-width: 0;
+}
+
+.post-link__title {
+  font-size: 1.125em;
+  line-height: 1.3;
+  margin: .1em 0 .25em;
 }
 
 .post-link__title + .post-link__excerpt {
@@ -104,13 +105,13 @@
   text-align: center;
 }
 
-// Homepage: which section each article belongs to
-.post-link__section {
+// Section (homepage only) and date, above each title
+.post-link__meta {
+  color: $muted-text-color;
   display: block;
   font-size: .75em;
   font-variant: small-caps;
-  color: $muted-text-color;
-  span + span::before {
+  > * + *::before {
     content: " \00b7  ";
   }
 }
@@ -126,10 +127,6 @@
   li {
     margin-left: 0;
     margin-right: 0;
-  }
-  .post-link {
-    padding-left: 0;
-    padding-right: 0;
   }
 }
 

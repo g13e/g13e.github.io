@@ -1,24 +1,18 @@
 <li>
-  <a href="{{ post.url | absolute_url }}" class="post-link">
-    <div class="post-link__heading">
-      {% if include.show_section and post.sections %}
-        <span class="post-link__section">
-          {% for section in site.data.sections %}{% if post.sections contains section.key %}<span>{{ section.title }}</span>{% endif %}{% endfor %}
-        </span>
-      {% endif %}
+  <a href="{{ post.url | relative_url }}" class="post-link">
+    {% if post.image %}
+      <img class="post-link__image" src="{{ post.image | relative_url }}" alt="" width="480" height="480">
+    {% endif %}
+    <div class="post-link__text">
+      <span class="post-link__meta">
+        {% if include.show_section and post.sections %}{% for section in site.data.sections %}{% if post.sections contains section.key %}<span>{{ section.title }}</span>{% endif %}{% endfor %}{% endif %}<time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time>
+      </span>
       {% unless post.title == "" %}
-          <h1 class="post-link__title">      
-            {{ post.title }}
-          </h1>
-      {% else %}
-        {% include post-excerpt.html %}
+        <h1 class="post-link__title">{{ post.title }}</h1>
       {% endunless %}
-      {% if post.title != "" and site.show_excerpts == true %}
+      {% if post.title == "" or site.show_excerpts == true %}
         {% include post-excerpt.html %}
       {% endif %}
     </div>
-    <span class="post-date">
-      {{ post.date | date: "%b %-d, '%y" }}
-    </span>
   </a>
 </li>
