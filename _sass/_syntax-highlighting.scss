@@ -82,3 +82,14 @@ code.highlighter-rouge {
   .vi    { color: #008080 } // Name.Variable.Instance
   .il    { color: #099 } // Literal.Number.Integer.Long
 }
+// Long code lines scroll inside their box instead of running over the edge
+div.highlight,
+pre.highlight {
+  max-width: 100%;
+  overflow-x: auto;
+}
+pre.highlight code {
+  margin: 0;
+  padding: 0;
+  white-space: pre;
+}
