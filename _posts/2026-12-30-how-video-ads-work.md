@@ -11,7 +11,7 @@ In that moment, a few seconds of your attention may be up for auction. Computers
 
 This article follows one ad through that moment: from an empty slot, through an auction, to your TV. On the way we'll open the two messages that make it possible, one written in a format called **OpenRTB** and the other in a format called **VAST**.
 
-*Short on time? [The one-minute version, without the technical names, is on YouTube](https://youtube.com/shorts/iBwZgS8DNj0).*
+*Prefer to watch? [The full video is on YouTube](https://youtu.be/IG0zIcaeG-o), and so is [a one-minute version](https://youtube.com/shorts/iBwZgS8DNj0) without the technical names.*
 
 ## Two sides that have never met
 
